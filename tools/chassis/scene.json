@@ -1,0 +1,572 @@
+{
+ "look": {
+  "sky": [
+   0.17,
+   0.18,
+   0.2
+  ],
+  "sky_power": 0.6,
+  "exposure": 0.3,
+  "lights": [
+   [
+    [
+     -8,
+     6,
+     15
+    ],
+    900,
+    [
+     1.0,
+     0.97,
+     0.92
+    ],
+    9,
+    6
+   ],
+   [
+    [
+     2,
+     -12,
+     9
+    ],
+    380,
+    [
+     1.0,
+     0.98,
+     0.96
+    ],
+    14,
+    4
+   ],
+   [
+    [
+     12,
+     2,
+     7
+    ],
+    300,
+    [
+     0.9,
+     0.95,
+     1.0
+    ],
+    4,
+    8
+   ],
+   [
+    [
+     0,
+     10,
+     7
+    ],
+    320,
+    [
+     1.0,
+     0.95,
+     0.88
+    ],
+    13,
+    1.2
+   ]
+  ]
+ },
+ "pages": [
+  {
+   "name": "limit",
+   "parts": [
+    {
+     "kind": "print",
+     "picture": "print.png",
+     "q": [
+      4,
+      4,
+      1276,
+      262
+     ],
+     "side": [
+      17,
+      17,
+      19
+     ],
+     "bevel": 0.035,
+     "mat": {
+      "rough": 0.5,
+      "spec": 0.3
+     }
+    },
+    {
+     "kind": "print",
+     "picture": "print.png",
+     "q": [
+      4,
+      268,
+      1276,
+      624
+     ],
+     "side": [
+      17,
+      17,
+      19
+     ],
+     "bevel": 0.035,
+     "mat": {
+      "rough": 0.5,
+      "spec": 0.3
+     }
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      28,
+      43,
+      44
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 36,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      222,
+      43,
+      238
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 230,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      28,
+      1267,
+      44
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 36,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      222,
+      1267,
+      238
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 230,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      294,
+      43,
+      310
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 302,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      13,
+      582,
+      43,
+      598
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 28,
+     "y": 590,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      294,
+      1267,
+      310
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 302,
+     "r": 11
+    },
+    {
+     "kind": "hole",
+     "q": [
+      1237,
+      582,
+      1267,
+      598
+     ]
+    },
+    {
+     "kind": "screw",
+     "x": 1252,
+     "y": 590,
+     "r": 11
+    },
+    {
+     "kind": "knob",
+     "style": "studio",
+     "x": 150,
+     "y": 126,
+     "r": 66
+    },
+    {
+     "kind": "window",
+     "q": [
+      98,
+      214,
+      202,
+      248
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "studio",
+     "x": 342,
+     "y": 126,
+     "r": 66
+    },
+    {
+     "kind": "window",
+     "q": [
+      290,
+      214,
+      394,
+      248
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "studio",
+     "x": 484,
+     "y": 70,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      526,
+      57,
+      604,
+      97
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "studio",
+     "x": 484,
+     "y": 194,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      526,
+      181,
+      604,
+      221
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "studio",
+     "x": 100,
+     "y": 336,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      142,
+      323,
+      236,
+      363
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "studio",
+     "x": 100,
+     "y": 450,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      142,
+      437,
+      236,
+      477
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "studio",
+     "x": 100,
+     "y": 564,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      142,
+      551,
+      236,
+      591
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "studio",
+     "x": 292,
+     "y": 336,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      334,
+      323,
+      428,
+      363
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "studio",
+     "x": 484,
+     "y": 336,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      526,
+      323,
+      604,
+      363
+     ]
+    },
+    {
+     "kind": "knob",
+     "style": "studio",
+     "x": 666,
+     "y": 564,
+     "r": 29
+    },
+    {
+     "kind": "window",
+     "q": [
+      708,
+      551,
+      852,
+      591
+     ]
+    },
+    {
+     "kind": "window",
+     "q": [
+      474,
+      551,
+      578,
+      591
+     ]
+    },
+    {
+     "kind": "glass",
+     "q": [
+      868,
+      20,
+      1098,
+      168
+     ],
+     "picture": "vu.png",
+     "emit": 0.3
+    },
+    {
+     "kind": "glass",
+     "q": [
+      632,
+      284,
+      1216,
+      496
+     ]
+    },
+    {
+     "kind": "key",
+     "q": [
+      640,
+      43,
+      690,
+      79
+     ],
+     "picture": "key_small.png",
+     "lit": "key_small_lit.png"
+    },
+    {
+     "kind": "key",
+     "q": [
+      1118,
+      43,
+      1160,
+      79
+     ],
+     "picture": "key_small.png",
+     "lit": "key_small_lit.png"
+    },
+    {
+     "kind": "key",
+     "q": [
+      640,
+      94,
+      690,
+      130
+     ],
+     "picture": "key_small.png",
+     "lit": "key_small_lit.png"
+    },
+    {
+     "kind": "key",
+     "q": [
+      1118,
+      94,
+      1160,
+      130
+     ],
+     "picture": "key_small.png",
+     "lit": "key_small_lit.png"
+    },
+    {
+     "kind": "key",
+     "q": [
+      640,
+      145,
+      690,
+      181
+     ],
+     "picture": "key_small.png",
+     "lit": "key_small_lit.png"
+    },
+    {
+     "kind": "key",
+     "q": [
+      1118,
+      145,
+      1160,
+      181
+     ],
+     "picture": "key_small.png",
+     "lit": "key_small_lit.png"
+    },
+    {
+     "kind": "key",
+     "q": [
+      640,
+      196,
+      690,
+      232
+     ],
+     "picture": "key_small.png",
+     "lit": "key_small_lit.png"
+    },
+    {
+     "kind": "key",
+     "q": [
+      1118,
+      196,
+      1160,
+      232
+     ],
+     "picture": "key_small.png",
+     "lit": "key_small_lit.png"
+    },
+    {
+     "kind": "key",
+     "q": [
+      799,
+      118,
+      847,
+      160
+     ],
+     "picture": "key_small.png",
+     "lit": "key_small_lit.png"
+    },
+    {
+     "kind": "key",
+     "q": [
+      264,
+      434,
+      420,
+      484
+     ],
+     "picture": "key_match.png",
+     "lit": "key_match_lit.png"
+    },
+    {
+     "kind": "key",
+     "q": [
+      264,
+      548,
+      420,
+      598
+     ],
+     "picture": "key_listen.png",
+     "lit": "key_listen_lit.png"
+    },
+    {
+     "kind": "key",
+     "q": [
+      456,
+      434,
+      596,
+      484
+     ],
+     "picture": "key_auto.png",
+     "lit": "key_auto_lit.png"
+    },
+    {
+     "kind": "key",
+     "q": [
+      888,
+      548,
+      1036,
+      598
+     ],
+     "picture": "key_zero.png",
+     "lit": "key_zero_lit.png"
+    }
+   ]
+  }
+ ]
+}

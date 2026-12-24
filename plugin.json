@@ -1,0 +1,28 @@
+{
+  "name": "Limitz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Lmtz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "LIMITZ",
+  "knobs": [
+    { "parameter": 1, "label": "Input" },
+    { "parameter": 2, "label": "Ceiling" },
+    { "parameter": 6, "label": "Clip" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 4, "label": "Release" },
+    { "parameter": 5, "label": "Style" },
+    { "parameter": 7, "label": "Heat" }
+  ],
+  "file32": "VST/limitz-arm32.so",
+  "file64": "VST/limitz-arm64.so",
+  "description": "A peak limiter for the end of a mix, in the shape of a classic black two-unit studio rack: a ceiling nothing gets past, five styles of squeeze, a soft clipper, warmth, and a loudness meter with targets, true peak and a history. Match the level to judge the sound, or hear only what is taken away. With a BENT page of eight circuit bends.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

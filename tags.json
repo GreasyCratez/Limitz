@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "limitz",
+  "kind": "effect",
+  "style": "dynamics",
+  "family": "Dynamics",
+  "tags": ["limiter", "mastering", "loudness", "soft-clipper", "metering", "vintage", "mixing"],
+  "clap": ["audio-effect", "limiter", "mastering", "stereo"],
+  "vst3": "Fx|Dynamics"
+}
